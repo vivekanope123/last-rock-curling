@@ -1,3 +1,9 @@
+// LAST ROCK — a curling game where every stone carves a groove into the
+// ice, later stones fall in and steer along it, and sweeping melts a
+// groove flat again. Eight rinks, eight AI skips, one boss end.
+// Entrypoint: copies game/ + screenshots/ to the output directory and
+// writes the dossier the judge reads (see the starter notes below).
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
